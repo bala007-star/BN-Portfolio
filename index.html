@@ -1,0 +1,410 @@
+<!DOCTYPE html>
+<html class="no-js" lang="en">
+<head>
+<script src="https://cdn.jsdelivr.net/npm/emailjs-com@2/dist/email.min.js"></script>
+
+    <!--- basic page needs
+    ================================================== -->
+    <meta charset="utf-8">
+    <title>BN Portfolio</title>
+    <meta name="description" content="">
+    <meta name="author" content="">
+
+    <!-- mobile specific metas
+    ================================================== -->
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <!-- CSS
+    ================================================== -->
+    <link rel="stylesheet" href="css/base.css">
+    <link rel="stylesheet" href="css/main.css">
+    <link rel="stylesheet" href="css/vendor.css">
+
+    <!-- script
+    ================================================== -->
+    <script src="js/modernizr.js"></script>
+
+    <!-- favicons
+    ================================================== -->
+    <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="favicon-16x16.png">
+    <link rel="manifest" href="site.webmanifest">
+
+</head>
+
+<body id="top">
+
+
+    <!-- preloader
+    ================================================== -->
+    <div id="preloader">
+        <div id="loader" class="dots-fade">
+            <div></div>
+            <div></div>
+            <div></div>
+        </div>
+    </div>
+
+
+    <!-- header
+    ================================================== -->
+    <header class="s-header">
+
+        <div class="header-logo">
+            <a href="index.html">
+                <img src="images/logo.svg" alt="Homepage">
+            </a>
+        </div>
+
+        <div class="header-content">
+    
+            <nav class="row header-nav-wrap">
+                <ul class="header-nav">
+                    <li><a class="smoothscroll" href="#hero" title="Intro">Home</a></li>
+                    <li><a class="smoothscroll" href="#about" title="About">About</a></li>
+                    <li><a class="smoothscroll" href="#projects" title="Projects">Projects</a></li>
+                <li><a href="#" onclick="openContactForm()" class="btn-email" title="Contact us">Say Hello</a></li>
+
+
+                </ul>
+            </nav> <!-- end header-nav-wrap -->
+
+            
+
+        </div> <!-- end header-content -->
+
+        <a class="header-menu-toggle" href="#0"><span>Menu</span></a>
+
+    </header> 
+
+
+    <!-- hero
+    ================================================== -->
+    <section id="hero" class="s-hero target-section" data-parallax="scroll" data-image-src="images/hero-bg-3000.jpg" data-natural-width=3000 data-natural-height=2000 data-position-y=center>
+
+        <div class="row hero-content">
+
+            <div class="column large-full">
+
+                <h1>
+                Hello, I'm Balanantham, <br>
+                AI & Data Science Enthusiast.
+                </h1>
+
+                <ul class="hero-social">
+                    <li>
+                        <a href="https://www.linkedin.com/in/balanantham-s-960b55256?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app" title="">LinkedIn</a>
+                    </li>
+                    <li>
+                        <a href="https://github.com/bala007-star/balanantham.git" title="">Github</a>
+                    </li>
+                    
+                </ul> <!-- end hero-social -->
+
+            </div> 
+
+        </div> <!-- end hero-content -->
+
+        <div class="hero-scroll">
+            <a href="#about" class="scroll-link smoothscroll">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"><path d="M12 24l-8-9h6v-15h4v15h6z"/></svg>
+            </a>
+        </div> <!-- end hero-scroll -->
+
+    </section> <!-- end s-hero -->
+
+
+    <!-- about
+    ================================================== -->
+    <section id="about" class="s-about target-section">
+
+        <div class="s-about__section s-about__section--profile">
+
+            <div class="right-vert-line"></div>
+
+            <div class="row">
+                <div class="column large-6 medium-8 tab-full">
+
+                    <div class="section-intro" data-num="01" data-aos="fade-up">
+                        <h3 class="subhead">About Me</h3>
+                        <h1 class="display-1">I'm the kind of person who isn't afraid of challenges.</h1>
+                    </div>
+
+                    <div class="profile-pic" data-aos="fade-up">
+                        <img src="images/profile-pic.jpg" 
+                             srcset="images/profile-pic.jpg 1x, images/profile-pic@2x.jpg 2x" alt="">
+                    </div>
+
+                    <h3 data-aos="fade-up">Profile</h3>
+
+                    <p data-aos="fade-up">
+                     Eager to leverage academic knowledge in Python, deep learning, and model optimization to contribute to innovative AI solutions. Seeking an opportunity to learn and grow 
+                     in a dynamic environment while building hands-on experience in machine learning and AI. As an AI Research Engineer/ Analyst,I possess a strong background in computer science 
+                     and a passion for cutting-edge technologies. My expertise in programming languages and analytical tools allows me to effectively communicate complex ideas and deliver impactful results.
+                    </p>
+
+                </div>
+            </div>
+
+        </div> <!-- end s-about__section--profile -->
+
+        <div class="s-about__section">
+
+            <div class="row">
+                <div class="column">
+                    <h3 data-aos="fade-up">Career</h3>
+                </div>
+            </div>
+
+            <div class="career-entry">
+      <h3>B.Tech in CSE - Data Science with Artificial Intelligent</h3>
+      <p><strong>Dr.MGR Educational and Research Institute</strong> – 2022 to 2026</p>
+      
+    </div>
+
+
+    <div class="career-entry">
+      <h3>Certifications</h3>
+      <ul>
+        <li>MICROSOFT IDENTITY AND ACCESS ADMINISTRATOR TRAINING-SC-300, SC-200</li>
+        <li>NPTEL: PYTHON FOR  DATA SCIENCE</li>
+        <li>DATA ANALYTICS</li>
+      </ul>
+    </div>
+  </div>
+
+    </section> <!-- end s-about -->
+
+
+    <!-- services
+    ================================================== -->
+    <section id="projects" class="s-projects target-section h-dark-bg">
+        
+        <div class="row s-projects__content">
+
+            <div class="vert-line"></div>
+
+            <div class="column large-6 s-services__leftcol">
+                <div class="section-intro" data-num="02" data-aos="fade-up">
+                    <h3 class="subhead">Projects</h3>
+
+                    <h1 class="display-1">
+                    I design and build next-generation AI projects, including smart traffic management for emergency vehicles
+                    and conversational chatbots for restaurants.
+                    </h1>
+                </div>
+
+                <p class="lead" data-aos="fade-up">
+                My projects reflect my passion for solving real-world problems using AI, machine learning, and automation. 
+                From building intelligent traffic systems to interactive chatbots, I focus on creating impactful, scalable, 
+                and practical solutions using modern technologies. These projects not only demonstrate my technical proficiency 
+                but also showcase my ability to integrate APIs, develop user-friendly dashboards, and collaborate across systems.
+                </p>
+            </div> <!-- end  s-services--leftcol -->
+
+            <div class="column large-6">
+                <ul class="services-list" data-aos="fade-up">
+                    <li class="services-list__item is-active">
+                        <div class="services-list__item-header">
+                            <h5>AI Powered Traffic Management System for Emergency Vehicles</h5>
+                        </div>
+                        <div class="services-list__item-body">
+                            <p>
+                            Developed an AI-powered traffic management system to reduce emergency response times in urban environments.
+                            The system leverages real-time CCTV footage, GPS, and traffic data, using machine learning and computer vision for analysis.
+                            It dynamically identifies optimal routes for ambulances and emergency vehicles.Automated alerts are sent to nearby drivers 
+                            and traffic personnel through a dedicated mobile app, enabling faster clearance.This innovative solution enhances road safety 
+                            and aligns with the goals of sustainable smart city initiatives.
+                            </p>
+                        </div>
+                    </li> <!-- services-list__item -->
+                    <li class="services-list__item">
+                        <div class="services-list__item-header">
+                            <h5>Restaurant Chatbot using Watson Assistant</h5>
+                        </div>
+                        <div class="services-list__item-body">
+                            <p>
+                            Built a conversational chatbot leveraging IBM Watson Assistant to handle customer queries for restaurants.
+                            The bot manages reservations, answers FAQs, and assists with menu selections via natural language understanding.It enhances customer 
+                            engagement and streamlines restaurant operations with 24/7 support.Highlights my skills in AI integration and creating seamless user experiences in the hospitality sector.
+                            </p>
+                        </div>
+                    </li> <!-- services-list__item -->
+                    
+
+    </section> <!-- end s-services -->
+
+    
+
+    <!-- footer
+    ================================================== -->
+    <footer class="s-footer h-dark-bg">
+        
+        <div class="right-vert-line"></div>
+
+        <div class="row s-footer__main">
+            <div class="column large-6">
+                <div class="section-intro" data-aos="fade-up">
+                    <h3 class="subhead">Get In Touch</h3>
+
+                    <h1 class="display-1">
+                    Have an idea or a concept that really excite you?
+                    Let's turn that idea into reality. Shoot me a message.
+                    </h1>
+                </div>
+
+                <div class="footer-email-us">
+  <a href="#" onclick="openContactForm()" class="btn btn--primary h-full-width">Let's Talk</a>
+</div>
+<div id="contact-modal" class="modal">
+  <div class="modal-content">
+    <span class="close" onclick="closeContactForm()">&times;</span>
+    <button class="close-btn" onclick="closeContactForm()" aria-label="Close Modal">&times;</button>
+
+    <h2>Contact Me</h2>
+    <form id="contact-form">
+      <input type="text" name="user_name" placeholder="Your Name" required>
+      <input type="email" name="user_email" placeholder="Your Email" required>
+      <textarea name="message" placeholder="Your Message" required></textarea>
+      <button type="submit" class="btn">Send Message</button>
+      <p id="form-status"></p>
+    </form>
+  </div>
+</div>
+<script>
+  // Initialize EmailJS
+  emailjs.init("iPHXI0OwuUmotZMLs");
+
+  // Modal control
+  function openContactForm() {
+    document.getElementById("contact-modal").style.display = "flex";
+  }
+
+  function closeContactForm() {
+    document.getElementById("contact-modal").style.display = "none";
+    document.getElementById("form-status").textContent = ""; // Clear message
+  }
+
+  // Handle contact form submission
+  document.getElementById("contact-form").addEventListener("submit", function(event) {
+    event.preventDefault();
+
+    const statusEl = document.getElementById("form-status");
+    statusEl.style.color = "#555";
+    statusEl.textContent = "Sending...";
+
+    emailjs.sendForm("service_zy3bjmo", "template_v6fb8cv", this)
+      .then(() => {
+        statusEl.style.color = "green";
+        statusEl.textContent = "✅ Message sent successfully!";
+        this.reset();
+
+        // Close the modal after 2.5 seconds
+        setTimeout(() => {
+          closeContactForm();
+        }, 2500);
+      }, (error) => {
+        statusEl.style.color = "red";
+        statusEl.textContent = "❌ Failed to send message. Please try again.";
+        console.error("EmailJS error:", error);
+      });
+  });
+</script>
+
+
+            </div>
+
+            <div class="column large-5">
+                <div class="footer-contacts">
+                    <div class="footer-contact-block" data-aos="fade-up">
+                        <h5 class="footer-contact-block__header">
+                            Email
+                        </h5>
+                        <p class="footer-contact-block__content">
+                            <a href="mailto:balanantham4@gmail.com">balanantham4@gmail.com</a>
+                        </p>
+                    </div> <!-- end footer-contact-block -->
+                    <div class="footer-contact-block" data-aos="fade-up">
+                        <h5 class="footer-contact-block__header">
+                            Phone
+                        </h5>
+                        <p class="footer-contact-block__content">
+                            <a href="tel:+918056921848">+918056921848</a>
+                        </p>
+                    </div> <!-- end footer-contact-block -->
+                    <br>
+                    <div class="footer-contact-block" data-aos="fade-up">
+                        <h5 class="footer-contact-block__header">
+                            Social
+                        </h5>
+                        <ul class="footer-contact-block__list">
+                            
+                            <li><a href="https://www.instagram.com/__x_bala_x_?igsh=dWN6MjUxd3NvNmk1">Instagram</a></li>
+                            <li><a href="https://www.facebook.com/share/1CJkdBgvzN/">facebook</a></li>
+                            <li><a href="https://www.linkedin.com/in/balanantham-s-960b55256?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app">LinkedIn</a></li>
+                        </ul>
+                    </div> <!-- end footer-contact-block -->
+                </div>
+            </div>
+        </div> <!-- end s-footer__main -->
+
+       
+
+            <div class="ss-go-top">
+                <a class="smoothscroll" title="Back to Top" href="#top">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"><path d="M12 0l8 9h-6v15h-4v-15h-6z"/></svg>
+                </a>
+            </div> <!-- end ss-go-top -->
+        </div> <!-- end s-footer__bottom -->
+
+    </footer> <!-- end s-footer -->
+
+
+    <!-- photoswipe background
+    ================================================== -->
+    <div aria-hidden="true" class="pswp" role="dialog" tabindex="-1">
+
+        <div class="pswp__bg"></div>
+        <div class="pswp__scroll-wrap">
+
+            <div class="pswp__container">
+                <div class="pswp__item"></div>
+                <div class="pswp__item"></div>
+                <div class="pswp__item"></div>
+            </div>
+
+            <div class="pswp__ui pswp__ui--hidden">
+                <div class="pswp__top-bar">
+                    <div class="pswp__counter"></div><button class="pswp__button pswp__button--close" title="Close (Esc)"></button> <button class="pswp__button pswp__button--share" title=
+                    "Share"></button> <button class="pswp__button pswp__button--fs" title="Toggle fullscreen"></button> <button class="pswp__button pswp__button--zoom" title=
+                    "Zoom in/out"></button>
+                    <div class="pswp__preloader">
+                        <div class="pswp__preloader__icn">
+                            <div class="pswp__preloader__cut">
+                                <div class="pswp__preloader__donut"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="pswp__share-modal pswp__share-modal--hidden pswp__single-tap">
+                    <div class="pswp__share-tooltip"></div>
+                </div><button class="pswp__button pswp__button--arrow--left" title="Previous (arrow left)"></button> <button class="pswp__button pswp__button--arrow--right" title=
+                "Next (arrow right)"></button>
+                <div class="pswp__caption">
+                    <div class="pswp__caption__center"></div>
+                </div>
+            </div>
+
+        </div>
+
+    </div> <!-- end photoSwipe background -->
+
+
+    <!-- Java Script
+    ================================================== -->
+    <script src="js/jquery-3.2.1.min.js"></script>
+    <script src="js/plugins.js"></script>
+    <script src="js/main.js"></script>
+
+</body>
